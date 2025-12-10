@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+table {
+    margin: 40px auto;
+    border-collapse: separate;
+    border-spacing: 15px 15px;  
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th, td {
+    padding: 20px 30px;        
+    text-align: center;
+}
+
+th {
+    font-weight: bold;
+}
+
+img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+button {
+    padding: 5px 15px;
+    cursor: pointer;
+}

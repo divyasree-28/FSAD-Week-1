@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Table</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<table id="productTable">
+    <tr>
+        <th>P_ID</th>
+        <th>P_NAME</th>
+        <th>P_COST</th>
+        <th>P_IMAGE</th>
+        <th>UPDATE</th>
+        <th>DELETE</th>
+    </tr>
+
+    <tr>
+        <td>111</td>
+        <td>P_ONE</td>
+        <td><i class="fas fa-indian-rupee-sign"></i> 10000</td>
+        <td><img src="flipcart logo.png" alt="Flipkart"></td>
+        <td><button type="button" onclick="updateRow(this)">UPDATE</button></td>
+        <td><button type="button" onclick="deleteRow(this)">DELETE</button></td>
+    </tr>
+
+    <tr>
+        <td>222</td>
+        <td>P_TWO</td>
+        <td><i class="fas fa-indian-rupee-sign"></i> 20000</td>
+        <td><img src="amazon logo.png" alt="Amazon"></td>
+        <td><button type="button" onclick="updateRow(this)">UPDATE</button></td>
+        <td><button type="button" onclick="deleteRow(this)">DELETE</button></td>
+    </tr>
+
+    <tr>
+        <td>333</td>
+        <td>P_THREE</td>
+        <td><i class="fas fa-indian-rupee-sign"></i> 30000</td>
+        <td><img src="Myntra logo.png" alt="Myntra"></td>
+        <td><button type="button" onclick="updateRow(this)">UPDATE</button></td>
+        <td><button type="button" onclick="deleteRow(this)">DELETE</button></td>
+    </tr>
+</table>
+<script src="script.js"></script>
+</body>
+</html>
